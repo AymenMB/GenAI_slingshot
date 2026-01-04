@@ -1,0 +1,13 @@
+{
+  "name": "GenAI Slingshot",
+  "description": "AI-powered bubble shooter game using Gemini 3 Flash for strategic gameplay analysis. Developed as an AI for Games project at Polytechnique Sousse.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "authors": [
+    "Aymen Mabrouk",
+    "Mohamed Amine Ben Charrada"
+  ],
+  "institution": "Polytechnique Sousse",
+  "course": "AI for Games"
+}
